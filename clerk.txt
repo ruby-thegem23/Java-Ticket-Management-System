@@ -1,0 +1,192 @@
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: t
+Fascinating Aida: 5 tickets available @ £15.5
+Professor Elemental: 11 tickets available @ £8.99
+Spooky Men: 2 tickets available @ £10.99
+The Ukulele Orchestra of Great Britain: 7 tickets available @ £25.3
+Weird Al: 4 tickets available @ £28.99
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: b
+Please enter your First name and Last name  : Mark Smith
+Which ticket would you like to purchase?
+Spooky Men
+How many tickets would you like?
+2
+Ticket purchased!
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: b
+Please enter your First name and Last name  : Mark Smith
+Which ticket would you like to purchase?
+Fascinating Aida
+How many tickets would you like?
+3
+Ticket purchased!
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: b
+Please enter your First name and Last name  : Mark Smith
+Which ticket would you like to purchase?
+Professor Elemental
+How many tickets would you like?
+5
+Ticket purchased!
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: b
+Please enter your First name and Last name  : Mark Smith
+Which ticket would you like to purchase?
+Weird Al
+How many tickets would you like?
+5
+Sorry you can not hold more than 3 types of tickets^^ 
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: b
+Please enter your First name and Last name  : Michael Jones
+Which ticket would you like to purchase?
+The Ukulele Orchestra of Great Britain
+How many tickets would you like?
+3
+Ticket purchased!
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: b
+Please enter your First name and Last name  : Mark Jones
+Which ticket would you like to purchase?
+Weird Al
+How many tickets would you like?
+4
+Ticket purchased!
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: b
+Please enter your First name and Last name  : Ted Smith
+Which ticket would you like to purchase?
+Professor Elemental
+How many tickets would you like?
+2
+Ticket purchased!
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: b
+Please enter your First name and Last name  : Ted Smith
+Which ticket would you like to purchase?
+Weird Al
+How many tickets would you like?
+1
+We have sent you a letter, please have a look
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: c
+Please enter your First name and Last name: Mark Jones
+Which ticket would you like to cancel?
+Weird Al
+How many tickets would you return?
+1
+Ticket cancelled successfully!
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: b
+Please enter your First name and Last name  : Ted Smith
+Which ticket would you like to purchase?
+Weird Al
+How many tickets would you like?
+1
+Ticket purchased!
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: c
+Please enter your First name and Last name: Ted Smith
+Which ticket would you like to cancel?
+Fascinating Aida
+How many tickets would you return?
+20
+Bro you don't have this ticket! 
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: c
+Please enter your First name and Last name: Michael Jones
+Which ticket would you like to cancel?
+The Ukulele Orchestra of Great Britain
+How many tickets would you return?
+3
+Ticket cancelled successfully!
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: c
+Please enter your First name and Last name: Mark Smith
+Which ticket would you like to cancel?
+Professor Elemental
+How many tickets would you return?
+7
+Sorry return unsuccessful, you only have: 5 Professor Elemental
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: l
+Invalid option!
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: b
+Please enter your First name and Last name  : 546
+Member not found!Please try it again! 
+
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: b
+Please enter your First name and Last name  : TY UIII
+Member not found!Please try it again! 
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: b
+Please enter your First name and Last name  : Michael Jones
+Which ticket would you like to purchase?
+ffjsdiojfsd
+Ticket not found!Please try it again.
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: b
+Please enter your First name and Last name  : Michael Jones
+Which ticket would you like to purchase?
+Professor Elemental
+How many tickets would you like?
+-5
+Please enter a positive integer!(qty need to >0)
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: b
+Please enter your First name and Last name  : Michael Jones
+Which ticket would you like to purchase?
+The Ukulele Orchestra of Great Britain
+How many tickets would you like?
+0.6353
+Please enter a positive integer!(qty need to >0)
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: c
+Please enter your First name and Last name: gff
+Member not found!Please try it again!
+
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: c
+Please enter your First name and Last name: ERT 75
+Member not found!Please try it again! 
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: c
+Please enter your First name and Last name: Michael Jones
+Which ticket would you like to cancel?
+Fascinating A
+Ticket not found!Please try it again.
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: c
+Please enter your First name and Last name: Michael Jones
+Which ticket would you like to cancel?
+Spooky Men
+How many tickets would you return?
+sdf
+Please enter a Number!
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: c
+Please enter your First name and Last name: Michael Jones
+Which ticket would you like to cancel?
+The Ukulele Orchestra of Great Britain
+How many tickets would you return?
+3
+Bro you don't have this ticket! 
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: c
+Please enter your First name and Last name: Michael Jones
+Which ticket would you like to cancel?
+Professor Elemental
+How many tickets would you return?
+-13556
+Please enter a positive integer!(qty need to >0)
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: b
+Please enter your First name and Last name  : Ted Smith
+Which ticket would you like to purchase?
+Professor Elemental
+How many tickets would you like?
+1
+Ticket purchased!
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: b
+Please enter your First name and Last name  : Mark Jones
+Which ticket would you like to purchase?
+Spooky Men
+How many tickets would you like?
+2
+We have sent you a letter, please have a look
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: m
+Member: Mark Jones
+  Weird Al: 3 @ £28.99 each, ticket price spend total:  £86.97
+Total: £86.97
+Member: Michael Jones
+No tickets purchased!
+Total: £0.00
+Member: Mark Smith
+  Spooky Men: 2 @ £10.99 each, ticket price spend total:  £21.98
+  Professor Elemental: 5 @ £8.99 each, ticket price spend total:  £44.95
+  Fascinating Aida: 3 @ £15.50 each, ticket price spend total:  £46.50
+Total: £113.43
+Member: Ted Smith
+  Professor Elemental: 3 @ £8.99 each, ticket price spend total:  £26.97
+  Weird Al: 1 @ £28.99 each, ticket price spend total:  £28.99
+Total: £55.96
+Please enter LOWERCASE :(f)-Finish, (t)-Tickets, (m)-Members, (b)-Buy, (c)-Cancel: f
+Program Finished!
+
+Process finished with exit code 0

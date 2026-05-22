@@ -75,7 +75,7 @@ Then use the menu:
 
 ## 🏫 Academic Context
 
-Developed as assessed coursework for **CSC8019 — Object Oriented Programming**
-at Newcastle University.
+Developed as assessed coursework for **CSC8023 — Object Oriented Programming**
+at Newcastle University(November 2025).
 
 > *AI tools were used only for brainstorming and debugging, in accordance with the module policy.*
